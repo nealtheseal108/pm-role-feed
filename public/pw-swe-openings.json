@@ -1,6 +1,6 @@
 {
-  "updated": 1795978850,
-  "count": 13,
+  "updated": 1796038733,
+  "count": 12,
   "nyc": 0,
   "roles": [
     {
@@ -70,14 +70,6 @@
     {
       "company": "IBM",
       "title": "Software Developer Intern 2027 - Austin",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133131&source=WEB_Search_NA",
-      "location": "",
-      "nyc": false,
-      "src": "careerpage"
-    },
-    {
-      "company": "IBM",
-      "title": "Software Developer Intern 2027",
       "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133131&source=WEB_Search_NA",
       "location": "",
       "nyc": false,
