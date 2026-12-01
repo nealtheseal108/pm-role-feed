@@ -1,6 +1,6 @@
 {
-  "updated": 1796038733,
-  "count": 12,
+  "updated": 1796115056,
+  "count": 14,
   "nyc": 0,
   "roles": [
     {
@@ -29,8 +29,16 @@
     },
     {
       "company": "Garmin",
+      "title": "EMBEDDED SOFTWARE ENGINEER INTERN (AUDIO PRODUCTS)",
+      "url": "https://careers.garmin.com/jobs/20129?lang=en-us&previousLocale=en-US",
+      "location": "",
+      "nyc": false,
+      "src": "careerpage"
+    },
+    {
+      "company": "Garmin",
       "title": "SOFTWARE ENGINEERING INTERN (WEB/MOBILE)",
-      "url": "https://careers.garmin.com/jobs/20055?lang=en-us&previousLocale=en-US",
+      "url": "https://careers.garmin.com/jobs/20255?lang=en-us&previousLocale=en-US",
       "location": "",
       "nyc": false,
       "src": "careerpage"
@@ -55,6 +63,14 @@
       "company": "IBM",
       "title": "Software Developer Intern/Tucson-AZ",
       "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130092&source=WEB_Search_NA",
+      "location": "",
+      "nyc": false,
+      "src": "careerpage"
+    },
+    {
+      "company": "IBM",
+      "title": "Software Developer Intern 2027 (12 month Placement)",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=147282&source=WEB_Search_NA",
       "location": "",
       "nyc": false,
       "src": "careerpage"
