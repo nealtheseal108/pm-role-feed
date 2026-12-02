@@ -1,6 +1,6 @@
 {
-  "updated": 1796114979,
-  "count": 8,
+  "updated": 1796198271,
+  "count": 7,
   "nyc": 0,
   "roles": [
     {
@@ -31,14 +31,6 @@
       "company": "IBM",
       "title": "Product Manager Intern 2027",
       "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509&source=WEB_Search_NA",
-      "location": "",
-      "nyc": false,
-      "src": "careerpage"
-    },
-    {
-      "company": "IBM",
-      "title": "Product Manager Intern 2027 - Lowell",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132983&source=WEB_Search_NA",
       "location": "",
       "nyc": false,
       "src": "careerpage"
