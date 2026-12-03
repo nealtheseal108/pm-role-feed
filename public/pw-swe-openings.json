@@ -1,6 +1,6 @@
 {
-  "updated": 1796198350,
-  "count": 14,
+  "updated": 1796301782,
+  "count": 11,
   "nyc": 0,
   "roles": [
     {
@@ -23,22 +23,6 @@
       "company": "Garmin",
       "title": "SOFTWARE ENGINEER INTERN",
       "url": "https://careers.garmin.com/jobs/20081?lang=en-us&previousLocale=en-US",
-      "location": "",
-      "nyc": false,
-      "src": "careerpage"
-    },
-    {
-      "company": "Garmin",
-      "title": "EMBEDDED SOFTWARE ENGINEER INTERN (AUDIO PRODUCTS)",
-      "url": "https://careers.garmin.com/jobs/20129?lang=en-us&previousLocale=en-US",
-      "location": "",
-      "nyc": false,
-      "src": "careerpage"
-    },
-    {
-      "company": "Garmin",
-      "title": "SOFTWARE ENGINEERING INTERN (WEB/MOBILE)",
-      "url": "https://careers.garmin.com/jobs/20255?lang=en-us&previousLocale=en-US",
       "location": "",
       "nyc": false,
       "src": "careerpage"
@@ -79,14 +63,6 @@
       "company": "IBM",
       "title": "Silicon Technology Research and Development Software Engineering Intern - 2027",
       "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132407&source=WEB_Search_NA",
-      "location": "",
-      "nyc": false,
-      "src": "careerpage"
-    },
-    {
-      "company": "IBM",
-      "title": "Software Developer Intern 2027 - Austin",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133131&source=WEB_Search_NA",
       "location": "",
       "nyc": false,
       "src": "careerpage"
