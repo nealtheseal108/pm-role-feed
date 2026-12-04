@@ -1,5 +1,5 @@
 {
-  "updated": 1796301782,
+  "updated": 1796378055,
   "count": 11,
   "nyc": 0,
   "roles": [
@@ -13,16 +13,16 @@
     },
     {
       "company": "Garmin",
-      "title": "SOFTWARE ENGINEER INTERN - REAL TIME AVIATION DATA",
-      "url": "https://careers.garmin.com/jobs/20081?lang=en-us&previousLocale=en-US",
+      "title": "SOFTWARE ENGINEER INTERN",
+      "url": "https://careers.garmin.com/jobs/20129?lang=en-us&previousLocale=en-US",
       "location": "",
       "nyc": false,
       "src": "careerpage"
     },
     {
       "company": "Garmin",
-      "title": "SOFTWARE ENGINEER INTERN",
-      "url": "https://careers.garmin.com/jobs/20081?lang=en-us&previousLocale=en-US",
+      "title": "EMBEDDED SOFTWARE ENGINEER INTERN (AUDIO PRODUCTS)",
+      "url": "https://careers.garmin.com/jobs/20129?lang=en-us&previousLocale=en-US",
       "location": "",
       "nyc": false,
       "src": "careerpage"
@@ -86,7 +86,7 @@
     {
       "company": "ServiceNow",
       "title": "Security Software Engineer Intern",
-      "url": "https://careers.servicenow.com/jobs/744000162827365/security-software-engineer-intern/",
+      "url": "https://careers.servicenow.com/jobs/jbr0002605/security-software-engineer-intern/",
       "location": "",
       "nyc": false,
       "src": "careerpage"
