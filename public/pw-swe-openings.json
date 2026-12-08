@@ -1,6 +1,6 @@
 {
-  "updated": 1796642937,
-  "count": 10,
+  "updated": 1796710987,
+  "count": 11,
   "nyc": 0,
   "roles": [
     {
@@ -55,6 +55,14 @@
       "company": "IBM",
       "title": "Silicon Technology Research and Development Software Engineering Intern - 2027",
       "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132407&source=WEB_Search_NA",
+      "location": "",
+      "nyc": false,
+      "src": "careerpage"
+    },
+    {
+      "company": "SAP",
+      "title": "Full Stack Developer Intern (AI topics) SAP Business AI Singapore",
+      "url": "https://jobs.sap.com/en/jobs/744000165890449/full-stack-developer-intern-ai-topics-sap-business-ai-singapore/",
       "location": "",
       "nyc": false,
       "src": "careerpage"
