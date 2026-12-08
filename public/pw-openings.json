@@ -1,12 +1,20 @@
 {
-  "updated": 1796710910,
-  "count": 7,
+  "updated": 1796768068,
+  "count": 9,
   "nyc": 0,
   "roles": [
     {
       "company": "Amazon",
       "title": "Product Manager Intern - Poland",
-      "url": "https://www.amazon.jobs/en/search?base_query=product+manager+intern&job_type=Intern#",
+      "url": "https://atoz.amazon/en-us/jobs/job/10586354",
+      "location": "",
+      "nyc": false,
+      "src": "careerpage"
+    },
+    {
+      "company": "Amazon",
+      "title": "Save job Product Manager Intern - Poland",
+      "url": "https://atoz.amazon/en-us/jobs/job/10586354",
       "location": "",
       "nyc": false,
       "src": "careerpage"
@@ -14,7 +22,15 @@
     {
       "company": "Amazon",
       "title": "Product Manager Technical (PMT) Intern - Summer 2027",
-      "url": "https://www.amazon.jobs/en/jobs/10509639/product-manager-technical-pmt-intern-summer-2027",
+      "url": "https://atoz.amazon/en-us/jobs/job/10509639",
+      "location": "",
+      "nyc": false,
+      "src": "careerpage"
+    },
+    {
+      "company": "Amazon",
+      "title": "Save job Product Manager Technical (PMT) Intern - Summer 2027",
+      "url": "https://atoz.amazon/en-us/jobs/job/10509639",
       "location": "",
       "nyc": false,
       "src": "careerpage"

@@ -1,6 +1,6 @@
 {
-  "updated": 1796710987,
-  "count": 11,
+  "updated": 1796768145,
+  "count": 9,
   "nyc": 0,
   "roles": [
     {
@@ -29,14 +29,6 @@
     },
     {
       "company": "IBM",
-      "title": "Software Developer Intern-Rochester, MN",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130103&source=WEB_Search_NA",
-      "location": "",
-      "nyc": false,
-      "src": "careerpage"
-    },
-    {
-      "company": "IBM",
       "title": "Software Developer Intern/Tucson-AZ",
       "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130092&source=WEB_Search_NA",
       "location": "",
@@ -45,8 +37,8 @@
     },
     {
       "company": "IBM",
-      "title": "Software Developer Intern 2027 (12 month Placement)",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=147282&source=WEB_Search_NA",
+      "title": "Software Developer Intern-Rochester, MN",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130103&source=WEB_Search_NA",
       "location": "",
       "nyc": false,
       "src": "careerpage"
@@ -55,14 +47,6 @@
       "company": "IBM",
       "title": "Silicon Technology Research and Development Software Engineering Intern - 2027",
       "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132407&source=WEB_Search_NA",
-      "location": "",
-      "nyc": false,
-      "src": "careerpage"
-    },
-    {
-      "company": "SAP",
-      "title": "Full Stack Developer Intern (AI topics) SAP Business AI Singapore",
-      "url": "https://jobs.sap.com/en/jobs/744000165890449/full-stack-developer-intern-ai-topics-sap-business-ai-singapore/",
       "location": "",
       "nyc": false,
       "src": "careerpage"
