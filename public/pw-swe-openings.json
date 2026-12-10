@@ -1,6 +1,6 @@
 {
-  "updated": 1796827858,
-  "count": 9,
+  "updated": 1796888769,
+  "count": 10,
   "nyc": 0,
   "roles": [
     {
@@ -21,6 +21,14 @@
     },
     {
       "company": "IBM",
+      "title": "Software Engineer Intern",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148480&source=WEB_Search_NA",
+      "location": "",
+      "nyc": false,
+      "src": "careerpage"
+    },
+    {
+      "company": "IBM",
       "title": "AI Software Engineer Intern 2027",
       "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214&source=WEB_Search_NA",
       "location": "",
@@ -29,16 +37,16 @@
     },
     {
       "company": "IBM",
-      "title": "Software Developer Intern/Tucson-AZ",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130092&source=WEB_Search_NA",
+      "title": "Software Developer Intern-Rochester, MN",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130103&source=WEB_Search_NA",
       "location": "",
       "nyc": false,
       "src": "careerpage"
     },
     {
       "company": "IBM",
-      "title": "Software Developer Intern-Rochester, MN",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130103&source=WEB_Search_NA",
+      "title": "Software Developer Intern/Tucson-AZ",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130092&source=WEB_Search_NA",
       "location": "",
       "nyc": false,
       "src": "careerpage"
