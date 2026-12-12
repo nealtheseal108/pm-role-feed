@@ -1,12 +1,20 @@
 {
-  "updated": 1796960028,
-  "count": 11,
+  "updated": 1797046021,
+  "count": 12,
   "nyc": 1,
   "roles": [
     {
       "company": "Epic Systems",
       "title": "Software Developer Intern - Summer 2027",
       "url": "https://epic.avature.net/Careers/FolderDetail/Software-Developer/740",
+      "location": "",
+      "nyc": false,
+      "src": "careerpage"
+    },
+    {
+      "company": "Garmin",
+      "title": "SOFTWARE ENGINEER INTERN",
+      "url": "https://careers.garmin.com/jobs/20129?lang=en-us&previousLocale=en-US",
       "location": "",
       "nyc": false,
       "src": "careerpage"
@@ -53,16 +61,16 @@
     },
     {
       "company": "IBM",
-      "title": "Software Developer Intern 2027 SVL",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133139&source=WEB_Search_NA",
+      "title": "QA/Test Automation Developer Intern - Tucson, AZ",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142564&source=WEB_Search_NA",
       "location": "",
       "nyc": false,
       "src": "careerpage"
     },
     {
-      "company": "Garmin",
-      "title": "SOFTWARE ENGINEER INTERN",
-      "url": "https://careers.garmin.com/jobs/20129?lang=en-us&previousLocale=en-US",
+      "company": "IBM",
+      "title": "Software Developer Intern 2027 SVL",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133139&source=WEB_Search_NA",
       "location": "",
       "nyc": false,
       "src": "careerpage"
