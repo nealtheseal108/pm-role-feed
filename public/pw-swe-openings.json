@@ -1,6 +1,6 @@
 {
-  "updated": 1797452266,
-  "count": 9,
+  "updated": 1797496299,
+  "count": 3,
   "nyc": 0,
   "roles": [
     {
@@ -15,54 +15,6 @@
       "company": "Garmin",
       "title": "SOFTWARE ENGINEER INTERN",
       "url": "https://careers.garmin.com/jobs/20129?lang=en-us&previousLocale=en-US",
-      "location": "",
-      "nyc": false,
-      "src": "careerpage"
-    },
-    {
-      "company": "IBM",
-      "title": "AI Software Engineer Intern 2027",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214&source=WEB_Search_NA",
-      "location": "",
-      "nyc": false,
-      "src": "careerpage"
-    },
-    {
-      "company": "IBM",
-      "title": "Software Developer Intern/Tucson-AZ",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130092&source=WEB_Search_NA",
-      "location": "",
-      "nyc": false,
-      "src": "careerpage"
-    },
-    {
-      "company": "IBM",
-      "title": "Software Developer Intern 2027",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497&source=WEB_Search_NA",
-      "location": "",
-      "nyc": false,
-      "src": "careerpage"
-    },
-    {
-      "company": "IBM",
-      "title": "Silicon Technology Research and Development Software Engineering Intern - 2027",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132407&source=WEB_Search_NA",
-      "location": "",
-      "nyc": false,
-      "src": "careerpage"
-    },
-    {
-      "company": "IBM",
-      "title": "QA/Test Automation Developer Intern - Tucson, AZ",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142564&source=WEB_Search_NA",
-      "location": "",
-      "nyc": false,
-      "src": "careerpage"
-    },
-    {
-      "company": "IBM",
-      "title": "Software Developer Intern 2027 SVL",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133139&source=WEB_Search_NA",
       "location": "",
       "nyc": false,
       "src": "careerpage"
