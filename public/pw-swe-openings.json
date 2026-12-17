@@ -1,6 +1,6 @@
 {
-  "updated": 1797526908,
-  "count": 7,
+  "updated": 1797547054,
+  "count": 8,
   "nyc": 0,
   "roles": [
     {
@@ -39,6 +39,14 @@
       "company": "IBM",
       "title": "Silicon Technology Research and Development Software Engineering Intern - 2027",
       "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132407&source=WEB_Search_NA",
+      "location": "",
+      "nyc": false,
+      "src": "careerpage"
+    },
+    {
+      "company": "IBM",
+      "title": "Software Developer Intern 2027 - CAMBRIDGE",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149715&source=WEB_Search_NA",
       "location": "",
       "nyc": false,
       "src": "careerpage"
