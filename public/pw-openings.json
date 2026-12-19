@@ -1,6 +1,6 @@
 {
-  "updated": 1797696364,
-  "count": 9,
+  "updated": 1797716190,
+  "count": 10,
   "nyc": 0,
   "roles": [
     {
@@ -39,6 +39,14 @@
       "company": "Snowflake",
       "title": "Product Management Intern (Summer 2027)",
       "url": "https://careers.snowflake.com/us/en/job/SNCOUSB282FC4CD041487A8444EAB095749368EXTERNALENUS322B82F64B184F86AE34007F55C4BDBF/Product-Management-Intern-Summer-2027",
+      "location": "",
+      "nyc": false,
+      "src": "careerpage"
+    },
+    {
+      "company": "TikTok",
+      "title": "Platform Product Manager Intern (TikTok Platform Safety) - 2027 Start",
+      "url": "https://lifeattiktok.com/search/7669771531174971701",
       "location": "",
       "nyc": false,
       "src": "careerpage"
