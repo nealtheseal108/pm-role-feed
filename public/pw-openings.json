@@ -1,6 +1,6 @@
 {
-  "updated": 1797930382,
-  "count": 9,
+  "updated": 1797962725,
+  "count": 7,
   "nyc": 0,
   "roles": [
     {
@@ -36,14 +36,6 @@
       "src": "careerpage"
     },
     {
-      "company": "Snowflake",
-      "title": "Product Management Intern (Summer 2027)",
-      "url": "https://careers.snowflake.com/us/en/job/SNCOUSB282FC4CD041487A8444EAB095749368EXTERNALENUS322B82F64B184F86AE34007F55C4BDBF/Product-Management-Intern-Summer-2027",
-      "location": "",
-      "nyc": false,
-      "src": "careerpage"
-    },
-    {
       "company": "IBM",
       "title": "Product Management Intern 2027",
       "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=136426&source=WEB_Search_NA",
@@ -55,14 +47,6 @@
       "company": "IBM",
       "title": "Product Manager Intern 2027",
       "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509&source=WEB_Search_NA",
-      "location": "",
-      "nyc": false,
-      "src": "careerpage"
-    },
-    {
-      "company": "IBM",
-      "title": "AI Foundations - Technical Product Management - Internship 2027",
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=139968&source=WEB_Search_NA",
       "location": "",
       "nyc": false,
       "src": "careerpage"
