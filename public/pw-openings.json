@@ -1,6 +1,6 @@
 {
-  "updated": 1797962725,
-  "count": 7,
+  "updated": 1797981738,
+  "count": 8,
   "nyc": 0,
   "roles": [
     {
@@ -31,6 +31,14 @@
       "company": "Amazon",
       "title": "Save job Product Manager Technical (PMT) Intern - Summer 2027",
       "url": "https://atoz.amazon/en-us/jobs/job/10509639",
+      "location": "",
+      "nyc": false,
+      "src": "careerpage"
+    },
+    {
+      "company": "Snowflake",
+      "title": "Product Management Intern (Summer 2027)",
+      "url": "https://careers.snowflake.com/us/en/job/SNCOUSB282FC4CD041487A8444EAB095749368EXTERNALENUS322B82F64B184F86AE34007F55C4BDBF/Product-Management-Intern-Summer-2027",
       "location": "",
       "nyc": false,
       "src": "careerpage"
