@@ -1,6 +1,6 @@
 {
-  "updated": 1798153556,
-  "count": 8,
+  "updated": 1798189903,
+  "count": 9,
   "nyc": 0,
   "roles": [
     {
@@ -47,6 +47,14 @@
       "company": "IBM",
       "title": "Software Developer Intern 2027",
       "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497&source=WEB_Search_NA",
+      "location": "",
+      "nyc": false,
+      "src": "careerpage"
+    },
+    {
+      "company": "IBM",
+      "title": "Intern Applied AI Specialist – Cloud Full Stack Development – 2027",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960&source=WEB_Search_NA",
       "location": "",
       "nyc": false,
       "src": "careerpage"
